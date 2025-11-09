@@ -1,0 +1,301 @@
+Student_ID,Study_Hours,Attendance,Previous_Score,Sleep_Hours,Internet_Hours,Extra_Activities,Parent_Education,Final_Score,Pass_Fail
+S1001,6,82,98,8,2,Yes,High School,95.18,Pass
+S1002,3,50,33,5,5,Yes,Post Graduate,29.5,Fail
+S1003,4,68,45,9,1,No,Graduate,52.95,Pass
+S1004,6,51,53,6,1,Yes,Post Graduate,82.61,Pass
+S1005,2,93,31,6,2,No,Graduate,48.62,Pass
+S1006,7,75,61,6,1,No,Post Graduate,89.87,Pass
+S1007,4,81,53,9,2,Yes,Graduate,71.03,Pass
+S1008,4,55,41,6,0,Yes,High School,63.67,Pass
+S1009,6,81,79,7,2,No,Graduate,90.67,Pass
+S1010,1,53,64,8,2,Yes,Post Graduate,38.67,Fail
+S1011,2,60,62,5,3,No,Post Graduate,63.26,Pass
+S1012,6,66,62,5,2,Yes,Graduate,71.66,Pass
+S1013,2,87,90,9,2,Yes,High School,62.53,Pass
+S1014,2,73,80,6,5,No,High School,58.12,Pass
+S1015,7,54,72,6,0,Yes,Graduate,100.0,Pass
+S1016,4,83,41,4,3,No,Graduate,69.3,Pass
+S1017,3,55,96,8,5,Yes,Post Graduate,66.91,Pass
+S1018,7,71,94,7,4,No,High School,91.41,Pass
+S1019,7,60,62,5,0,No,Graduate,79.58,Pass
+S1020,2,97,69,4,0,Yes,High School,91.47,Pass
+S1021,5,65,72,4,4,No,Graduate,75.12,Pass
+S1022,4,82,73,9,2,Yes,Graduate,84.1,Pass
+S1023,1,58,58,5,5,Yes,High School,53.4,Pass
+S1024,7,55,42,9,1,Yes,Graduate,78.19,Pass
+S1025,3,65,41,7,3,No,Graduate,50.81,Pass
+S1026,5,78,75,4,1,No,Post Graduate,78.94,Pass
+S1027,5,52,31,4,4,Yes,Graduate,50.28,Pass
+S1028,1,69,64,8,0,Yes,Graduate,58.93,Pass
+S1029,7,85,37,7,0,No,Graduate,89.58,Pass
+S1030,3,68,55,4,3,Yes,Post Graduate,57.42,Pass
+S1031,4,75,63,7,0,Yes,High School,82.03,Pass
+S1032,0,52,36,5,0,No,Post Graduate,34.19,Fail
+S1033,3,68,97,6,3,Yes,Post Graduate,76.49,Pass
+S1034,1,69,87,4,5,No,High School,37.02,Fail
+S1035,5,81,58,8,5,Yes,Post Graduate,82.16,Pass
+S1036,4,56,65,5,3,No,High School,66.76,Pass
+S1037,3,90,50,7,4,Yes,Post Graduate,72.98,Pass
+S1038,0,82,65,9,0,Yes,High School,30.64,Fail
+S1039,0,89,39,5,0,No,Graduate,68.18,Pass
+S1040,2,88,53,4,4,Yes,Post Graduate,54.2,Pass
+S1041,2,67,93,7,5,No,Post Graduate,77.88,Pass
+S1042,6,89,78,6,2,Yes,Post Graduate,80.5,Pass
+S1043,1,50,65,5,2,No,Post Graduate,54.13,Pass
+S1044,7,60,53,4,2,No,Graduate,64.67,Pass
+S1045,3,77,52,8,5,No,Post Graduate,53.16,Pass
+S1046,3,74,91,9,5,No,Graduate,94.24,Pass
+S1047,7,99,66,7,4,Yes,Graduate,90.19,Pass
+S1048,6,72,41,5,0,Yes,Graduate,75.17,Pass
+S1049,5,80,84,5,4,No,Graduate,90.3,Pass
+S1050,5,79,42,6,4,No,High School,70.46,Pass
+S1051,6,91,52,6,5,No,High School,78.1,Pass
+S1052,5,84,59,8,2,Yes,Post Graduate,82.45,Pass
+S1053,2,56,46,9,1,Yes,High School,76.73,Pass
+S1054,3,65,91,8,0,Yes,High School,78.32,Pass
+S1055,6,75,42,4,5,Yes,Post Graduate,67.81,Pass
+S1056,3,97,88,4,2,No,Post Graduate,90.81,Pass
+S1057,7,98,48,8,1,No,Post Graduate,100.0,Pass
+S1058,0,51,78,9,1,No,High School,65.87,Pass
+S1059,2,50,41,8,5,Yes,High School,48.29,Pass
+S1060,4,97,90,9,3,Yes,Post Graduate,78.17,Pass
+S1061,2,61,48,9,0,Yes,Graduate,72.83,Pass
+S1062,6,54,38,7,1,No,Post Graduate,55.44,Pass
+S1063,4,86,57,9,5,No,Graduate,73.13,Pass
+S1064,0,81,81,6,5,Yes,Graduate,47.66,Pass
+S1065,6,58,45,9,2,No,Post Graduate,70.76,Pass
+S1066,1,90,98,9,3,Yes,Post Graduate,78.99,Pass
+S1067,3,84,41,9,0,Yes,Post Graduate,68.81,Pass
+S1068,0,68,54,4,4,No,High School,44.22,Pass
+S1069,3,97,81,6,2,Yes,Graduate,95.64,Pass
+S1070,5,65,82,6,1,No,High School,86.34,Pass
+S1071,1,52,52,8,1,Yes,High School,45.46,Pass
+S1072,1,69,45,7,2,No,Post Graduate,57.34,Pass
+S1073,0,73,86,9,5,No,High School,69.69,Pass
+S1074,1,82,68,5,1,No,Post Graduate,48.02,Pass
+S1075,4,73,82,7,3,Yes,Graduate,83.17,Pass
+S1076,1,60,71,7,0,Yes,Post Graduate,65.41,Pass
+S1077,3,98,87,6,3,No,High School,77.72,Pass
+S1078,3,57,68,7,1,No,High School,78.56,Pass
+S1079,6,85,43,9,4,Yes,Post Graduate,74.2,Pass
+S1080,3,87,34,9,0,Yes,Post Graduate,64.96,Pass
+S1081,6,89,64,4,0,Yes,High School,84.57,Pass
+S1082,3,69,47,9,2,No,Graduate,60.66,Pass
+S1083,4,84,38,9,2,Yes,Graduate,55.44,Pass
+S1084,7,97,87,6,4,Yes,Post Graduate,84.5,Pass
+S1085,6,74,46,9,5,No,Graduate,88.05,Pass
+S1086,2,84,36,4,0,Yes,High School,45.13,Pass
+S1087,5,74,75,5,4,Yes,Post Graduate,66.29,Pass
+S1088,0,78,42,6,2,Yes,High School,21.67,Fail
+S1089,3,67,69,5,2,No,High School,58.31,Pass
+S1090,1,95,71,6,0,No,Graduate,54.67,Pass
+S1091,7,67,38,8,3,No,Post Graduate,90.22,Pass
+S1092,3,51,79,7,1,No,Post Graduate,77.5,Pass
+S1093,1,84,56,8,2,No,Graduate,50.72,Pass
+S1094,5,65,95,9,5,No,High School,100.0,Pass
+S1095,5,90,34,5,5,No,High School,72.92,Pass
+S1096,5,85,58,9,2,Yes,High School,76.45,Pass
+S1097,1,82,66,7,3,Yes,High School,33.51,Fail
+S1098,3,53,67,6,3,No,Post Graduate,82.11,Pass
+S1099,5,82,37,7,4,Yes,Post Graduate,51.5,Pass
+S1100,4,63,94,4,5,Yes,Graduate,56.55,Pass
+S1101,6,70,46,7,4,No,Graduate,80.63,Pass
+S1102,1,97,74,4,5,Yes,Post Graduate,84.6,Pass
+S1103,1,69,33,7,1,Yes,Post Graduate,58.24,Pass
+S1104,3,57,65,4,1,Yes,High School,66.24,Pass
+S1105,1,56,99,5,0,Yes,High School,72.35,Pass
+S1106,1,52,60,9,4,Yes,Graduate,56.13,Pass
+S1107,5,66,48,9,2,No,Post Graduate,77.59,Pass
+S1108,3,82,90,8,4,No,Graduate,80.41,Pass
+S1109,5,97,83,9,2,No,Post Graduate,94.34,Pass
+S1110,6,61,68,6,3,Yes,High School,76.37,Pass
+S1111,7,100,48,7,4,No,Graduate,77.66,Pass
+S1112,6,71,68,8,3,Yes,Graduate,79.19,Pass
+S1113,7,71,96,6,1,Yes,Post Graduate,82.27,Pass
+S1114,5,95,74,6,1,Yes,High School,86.62,Pass
+S1115,6,79,42,4,0,Yes,Graduate,64.61,Pass
+S1116,3,87,87,9,4,No,High School,67.86,Pass
+S1117,0,87,49,5,3,No,Graduate,48.0,Pass
+S1118,5,94,90,5,2,Yes,High School,100.0,Pass
+S1119,7,100,68,8,1,No,Post Graduate,100.0,Pass
+S1120,4,57,30,5,1,Yes,Graduate,36.89,Fail
+S1121,7,76,32,7,2,No,Graduate,64.7,Pass
+S1122,4,76,91,5,3,No,High School,89.11,Pass
+S1123,1,83,92,8,3,Yes,High School,60.38,Pass
+S1124,6,70,54,5,4,No,Graduate,69.35,Pass
+S1125,4,79,85,7,4,Yes,Post Graduate,84.2,Pass
+S1126,7,82,62,4,5,No,High School,71.22,Pass
+S1127,1,77,67,8,5,Yes,High School,56.45,Pass
+S1128,0,96,35,4,0,Yes,High School,33.46,Fail
+S1129,3,82,87,4,1,No,Graduate,70.89,Pass
+S1130,3,54,73,4,4,No,Graduate,61.6,Pass
+S1131,3,97,74,6,3,Yes,Graduate,59.27,Pass
+S1132,4,68,61,9,2,No,Graduate,75.2,Pass
+S1133,0,53,74,6,3,No,Post Graduate,46.8,Pass
+S1134,4,84,90,9,1,Yes,Post Graduate,94.22,Pass
+S1135,6,98,76,4,5,Yes,Graduate,88.54,Pass
+S1136,4,66,50,8,3,No,Post Graduate,76.94,Pass
+S1137,0,93,65,9,0,Yes,High School,64.15,Pass
+S1138,0,77,48,7,1,Yes,High School,43.51,Pass
+S1139,6,79,49,7,5,Yes,High School,74.02,Pass
+S1140,0,78,86,5,2,No,Graduate,65.23,Pass
+S1141,7,95,47,9,5,No,High School,84.29,Pass
+S1142,0,55,76,8,0,Yes,Post Graduate,55.31,Pass
+S1143,3,84,78,6,1,No,Graduate,68.88,Pass
+S1144,7,90,43,4,2,Yes,Post Graduate,73.57,Pass
+S1145,7,86,44,5,0,No,High School,69.37,Pass
+S1146,6,73,60,7,5,Yes,High School,92.9,Pass
+S1147,2,78,30,6,0,Yes,High School,38.96,Fail
+S1148,2,98,83,6,1,No,Graduate,70.17,Pass
+S1149,0,95,32,4,4,Yes,Post Graduate,32.12,Fail
+S1150,7,80,45,9,0,No,Graduate,94.95,Pass
+S1151,2,84,86,7,0,No,Graduate,73.65,Pass
+S1152,2,82,41,8,5,Yes,High School,63.98,Pass
+S1153,0,70,45,6,5,Yes,Graduate,30.77,Fail
+S1154,2,81,53,4,2,No,Graduate,59.29,Pass
+S1155,4,72,57,8,5,Yes,High School,56.55,Pass
+S1156,1,82,37,9,3,Yes,Graduate,70.35,Pass
+S1157,6,52,65,7,1,Yes,High School,65.22,Pass
+S1158,1,67,37,9,1,Yes,High School,50.5,Pass
+S1159,0,74,87,6,4,Yes,High School,63.34,Pass
+S1160,3,91,89,8,4,No,High School,84.04,Pass
+S1161,6,80,79,8,1,No,Graduate,90.25,Pass
+S1162,0,52,57,8,4,Yes,High School,39.1,Fail
+S1163,7,89,70,6,2,Yes,High School,93.14,Pass
+S1164,3,95,93,6,5,Yes,Graduate,77.73,Pass
+S1165,1,73,56,9,1,No,Graduate,66.44,Pass
+S1166,0,99,92,5,4,Yes,Post Graduate,87.61,Pass
+S1167,7,81,46,9,1,No,Graduate,79.63,Pass
+S1168,6,96,62,7,3,No,Graduate,72.4,Pass
+S1169,6,71,58,4,0,No,Post Graduate,77.62,Pass
+S1170,5,72,42,8,5,Yes,Graduate,89.7,Pass
+S1171,7,51,75,5,1,No,Graduate,75.76,Pass
+S1172,4,76,64,4,0,Yes,Graduate,88.79,Pass
+S1173,2,91,35,5,4,No,Graduate,67.08,Pass
+S1174,3,51,98,9,0,Yes,Post Graduate,72.96,Pass
+S1175,7,75,76,6,5,No,Graduate,92.09,Pass
+S1176,5,66,54,8,1,Yes,Graduate,89.18,Pass
+S1177,2,89,95,9,3,No,Post Graduate,75.41,Pass
+S1178,2,82,39,4,4,Yes,High School,46.16,Pass
+S1179,0,58,85,4,1,Yes,Post Graduate,48.08,Pass
+S1180,2,92,59,4,5,Yes,High School,47.55,Pass
+S1181,4,97,34,4,4,Yes,Post Graduate,54.21,Pass
+S1182,6,88,62,4,2,No,Post Graduate,69.96,Pass
+S1183,5,78,94,5,0,No,Graduate,91.34,Pass
+S1184,2,91,47,9,5,Yes,High School,49.9,Pass
+S1185,0,75,78,8,2,No,Graduate,61.04,Pass
+S1186,4,84,40,6,1,Yes,High School,50.14,Pass
+S1187,1,99,55,6,3,Yes,Post Graduate,61.51,Pass
+S1188,6,74,92,9,4,No,Post Graduate,100.0,Pass
+S1189,6,73,88,9,0,Yes,High School,76.16,Pass
+S1190,5,62,56,6,4,Yes,Graduate,69.74,Pass
+S1191,6,56,78,6,1,No,Graduate,94.78,Pass
+S1192,2,85,62,5,4,Yes,Graduate,47.2,Pass
+S1193,0,94,30,7,0,Yes,Graduate,63.93,Pass
+S1194,6,69,50,8,1,Yes,Post Graduate,81.39,Pass
+S1195,6,50,84,4,4,Yes,Post Graduate,69.55,Pass
+S1196,1,57,35,7,3,No,Post Graduate,38.04,Fail
+S1197,1,95,98,9,5,No,Post Graduate,79.78,Pass
+S1198,3,65,34,6,1,No,Post Graduate,53.36,Pass
+S1199,4,63,32,7,5,Yes,Graduate,56.59,Pass
+S1200,2,61,82,8,1,Yes,Graduate,58.39,Pass
+S1201,6,100,52,9,3,No,Graduate,86.99,Pass
+S1202,7,72,82,4,5,Yes,Graduate,71.76,Pass
+S1203,6,64,66,4,2,Yes,Post Graduate,75.49,Pass
+S1204,0,77,46,8,0,Yes,Post Graduate,40.46,Pass
+S1205,3,83,30,8,2,Yes,Post Graduate,49.54,Pass
+S1206,4,51,80,6,4,No,High School,79.66,Pass
+S1207,7,81,74,4,3,No,Graduate,99.31,Pass
+S1208,3,72,33,9,2,No,Graduate,61.89,Pass
+S1209,5,71,91,7,1,Yes,Post Graduate,77.28,Pass
+S1210,4,100,94,9,4,No,Graduate,87.44,Pass
+S1211,6,74,61,5,4,No,Graduate,87.73,Pass
+S1212,6,71,63,5,2,Yes,Post Graduate,79.92,Pass
+S1213,4,71,68,8,2,Yes,High School,96.69,Pass
+S1214,6,98,55,6,3,No,High School,86.83,Pass
+S1215,2,91,63,5,0,No,High School,69.42,Pass
+S1216,4,55,83,4,2,No,Post Graduate,67.61,Pass
+S1217,3,64,32,9,2,No,Graduate,54.34,Pass
+S1218,4,92,79,9,5,Yes,Post Graduate,79.18,Pass
+S1219,7,86,41,8,1,No,Post Graduate,90.78,Pass
+S1220,6,82,94,7,5,No,Graduate,100.0,Pass
+S1221,2,57,83,8,5,Yes,High School,52.94,Pass
+S1222,2,93,34,7,4,No,High School,39.19,Fail
+S1223,5,93,86,8,0,Yes,Post Graduate,76.94,Pass
+S1224,3,54,46,8,1,Yes,High School,61.18,Pass
+S1225,1,88,76,8,3,Yes,Post Graduate,54.27,Pass
+S1226,1,53,52,7,3,No,Post Graduate,22.67,Fail
+S1227,4,55,43,7,2,No,Graduate,61.59,Pass
+S1228,5,94,95,8,2,Yes,Graduate,100.0,Pass
+S1229,0,81,80,5,3,No,Graduate,56.74,Pass
+S1230,4,79,67,6,2,No,Post Graduate,81.88,Pass
+S1231,5,96,93,6,0,Yes,Graduate,97.82,Pass
+S1232,3,84,67,6,5,Yes,High School,64.51,Pass
+S1233,3,89,79,7,2,No,High School,86.49,Pass
+S1234,3,65,59,7,4,Yes,Post Graduate,56.2,Pass
+S1235,3,62,80,5,2,No,Post Graduate,70.27,Pass
+S1236,3,99,92,6,1,No,Graduate,89.22,Pass
+S1237,5,91,81,6,0,No,Post Graduate,84.02,Pass
+S1238,5,79,67,8,1,No,Post Graduate,91.92,Pass
+S1239,2,68,59,7,1,Yes,High School,57.75,Pass
+S1240,7,66,80,6,4,Yes,High School,79.24,Pass
+S1241,1,68,34,9,0,Yes,Graduate,53.37,Pass
+S1242,6,77,58,5,0,Yes,Post Graduate,72.32,Pass
+S1243,3,75,33,9,0,No,Post Graduate,59.98,Pass
+S1244,0,86,39,9,0,No,High School,50.31,Pass
+S1245,6,75,85,5,0,Yes,Post Graduate,100.0,Pass
+S1246,5,72,46,9,4,No,High School,72.75,Pass
+S1247,0,58,46,6,2,No,Graduate,38.55,Fail
+S1248,0,61,98,7,1,No,High School,71.18,Pass
+S1249,0,50,63,5,0,Yes,Post Graduate,59.1,Pass
+S1250,2,50,35,8,2,Yes,Graduate,49.58,Pass
+S1251,5,96,82,9,2,Yes,High School,92.7,Pass
+S1252,0,83,95,5,1,No,High School,53.28,Pass
+S1253,3,81,72,4,4,Yes,Graduate,55.45,Pass
+S1254,4,97,52,4,3,Yes,Graduate,66.35,Pass
+S1255,0,74,84,7,3,Yes,High School,52.2,Pass
+S1256,2,89,45,6,2,Yes,Post Graduate,55.83,Pass
+S1257,6,94,37,7,5,Yes,High School,73.07,Pass
+S1258,5,50,33,7,5,Yes,Graduate,58.0,Pass
+S1259,7,65,33,7,1,No,High School,72.5,Pass
+S1260,2,88,85,7,3,No,Graduate,77.77,Pass
+S1261,0,54,54,8,2,Yes,Graduate,43.44,Pass
+S1262,5,71,96,8,4,Yes,Post Graduate,66.95,Pass
+S1263,4,78,96,5,3,No,Graduate,72.91,Pass
+S1264,0,52,56,4,2,No,Graduate,37.56,Fail
+S1265,2,61,61,7,2,Yes,Post Graduate,44.6,Pass
+S1266,1,75,79,5,0,Yes,Graduate,70.1,Pass
+S1267,3,65,90,4,4,Yes,Post Graduate,83.81,Pass
+S1268,7,100,80,9,0,Yes,Post Graduate,100.0,Pass
+S1269,6,86,48,6,1,No,Graduate,77.37,Pass
+S1270,2,71,50,8,0,Yes,Graduate,74.21,Pass
+S1271,5,78,34,9,0,Yes,High School,72.49,Pass
+S1272,7,63,71,4,3,Yes,Post Graduate,78.43,Pass
+S1273,7,77,90,9,5,Yes,High School,89.47,Pass
+S1274,7,54,51,6,2,No,Graduate,71.58,Pass
+S1275,0,96,50,4,4,No,High School,42.92,Pass
+S1276,3,98,99,9,0,No,Post Graduate,94.7,Pass
+S1277,0,79,30,8,4,Yes,High School,39.31,Fail
+S1278,5,95,34,8,5,Yes,Post Graduate,67.63,Pass
+S1279,0,54,41,5,5,No,Graduate,34.47,Fail
+S1280,1,61,75,9,0,Yes,Graduate,74.21,Pass
+S1281,3,65,63,7,1,Yes,Post Graduate,74.7,Pass
+S1282,3,75,78,9,0,No,Graduate,62.85,Pass
+S1283,5,75,74,4,3,No,Graduate,51.06,Pass
+S1284,6,97,56,4,2,No,Graduate,91.84,Pass
+S1285,1,70,55,9,1,No,Graduate,41.83,Pass
+S1286,2,88,76,6,0,Yes,Post Graduate,70.55,Pass
+S1287,0,85,85,8,4,Yes,High School,49.8,Pass
+S1288,4,82,92,4,1,No,High School,65.88,Pass
+S1289,0,79,77,8,1,Yes,Graduate,66.41,Pass
+S1290,7,86,90,4,0,No,High School,100.0,Pass
+S1291,0,72,55,5,1,No,High School,41.33,Pass
+S1292,2,59,65,7,4,Yes,Graduate,28.79,Fail
+S1293,0,54,30,4,5,No,Graduate,19.24,Fail
+S1294,1,85,37,8,1,Yes,High School,55.72,Pass
+S1295,1,83,81,5,5,Yes,Post Graduate,45.01,Pass
+S1296,3,80,76,4,4,Yes,Graduate,69.23,Pass
+S1297,5,59,85,6,0,Yes,Post Graduate,82.55,Pass
+S1298,6,68,43,7,2,No,High School,77.39,Pass
+S1299,4,81,57,4,1,Yes,Graduate,70.8,Pass
+S1300,7,50,31,5,2,No,Post Graduate,54.67,Pass
